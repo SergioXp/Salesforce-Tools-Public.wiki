@@ -4,8 +4,8 @@
 
 ## 📚 Documentation
 *   [Installation Guide](https://github.com/SergioXp/Salesforce-Tools-Public/blob/main/README.md)
-*   **User Manual** (See Private Repo for full details)
-*   **GUI Guide** (Streamlit Interface)
+*   [User Manual Summary](User-Manual-Summary)
+*   [GUI Guide](GUI-Guide)
 
 ## 🛠️ Tools Included
 1.  **Sync View**: Permission synchronization.
